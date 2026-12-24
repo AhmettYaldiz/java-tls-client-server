@@ -22,3 +22,27 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Build output and local IDE configuration
+build/
+out/
+target/
+.idea/
+.vscode/
+
+# Local TLS credentials and configuration
+cert/
+cert_regenerados/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+*.crt
+.env
+.env.*
+
+# Python
+__pycache__/
+.venv/
